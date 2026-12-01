@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>鼎信國際科技有限公司 | 精密 SMT 設備與電子製程耗材專家</title>
+  <meta name="description" content="鼎信國際科技有限公司（DingXin International Technology Co., Ltd.）專精於 SMT 自動化設備、分板機、清洗機、各廠牌貼片機特殊(異形)吸嘴客製、標準 Nozzle / Feeder、設備配件與維修、測溫器及無塵室耗材。" />
+  <meta name="theme-color" content="#060a11" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23060a11'/%3E%3Ccircle cx='14' cy='28' r='4' fill='%2338BDF8' opacity='.7'/%3E%3Ccircle cx='24' cy='18' r='5' fill='%2338BDF8'/%3E%3Ccircle cx='36' cy='20' r='4.5' fill='%230EA5E9'/%3E%3Ccircle cx='28' cy='32' r='4' fill='%2338BDF8'/%3E%3Cpolygon points='40,34 54,48 36,46' fill='%23F59E0B'/%3E%3C/svg%3E" />
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+  <style>
+    :root { color-scheme: dark; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background-color: #060a11;
+      color: #f1f5f9;
+      font-family: -apple-system, BlinkMacSystemFont, "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", "Segoe UI", sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-mono-tech {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+    .surface-card {
+      background: linear-gradient(180deg, #111b2d 0%, #0b1220 100%);
+      border: 1px solid rgba(148, 163, 184, 0.14);
+      box-shadow: inset 0 1px 0 rgba(248, 250, 252, 0.05), 0 12px 30px -14px rgba(2, 6, 23, 0.8);
+    }
+    .surface-card:hover { border-color: rgba(56, 189, 248, 0.38); }
+    .hero-canvas {
+      background:
+        radial-gradient(ellipse 68% 72% at 82% 38%, rgba(14, 165, 233, 0.16) 0%, transparent 62%),
+        radial-gradient(ellipse 40% 45% at 74% 66%, rgba(245, 158, 11, 0.11) 0%, transparent 60%),
+        linear-gradient(180deg, #070d18 0%, #060a11 100%);
+    }
+    .scrollbar-hide::-webkit-scrollbar { display: none; }
+    .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+    .spec-table th {
+      background: #132035;
+      color: #38bdf8;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 9px 12px;
+      text-align: left;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+      white-space: nowrap;
+    }
+    .spec-table td {
+      padding: 9px 12px;
+      font-size: 13px;
+      color: #e2e8f0;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.1);
+    }
+    .spec-table tr:nth-child(even) td { background: rgba(15, 23, 42, 0.45); }
+  </style>
+</head>
+<body class="bg-[#060a11] text-[#f1f5f9] min-h-screen flex flex-col">
+
+  <!-- Sticky Header Navigation -->
+  <header class="sticky top-0 z-40 bg-[#060a11]/90 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+      <button type="button" onclick="navigate('home')" class="flex items-center gap-3 text-left shrink-0 group">
+        <svg class="w-10 h-8 shrink-0" viewBox="0 0 64 48" fill="none" aria-hidden="true">
+          <circle cx="8" cy="24" r="2.6" fill="#38BDF8" opacity="0.55" />
+          <circle cx="14" cy="14" r="3" fill="#38BDF8" opacity="0.72" />
+          <circle cx="22" cy="9" r="3.4" fill="#38BDF8" opacity="0.88" />
+          <circle cx="31" cy="10" r="3.2" fill="#0EA5E9" />
+          <circle cx="39" cy="14" r="2.8" fill="#0EA5E9" />
+          <circle cx="17" cy="23" r="2.6" fill="#94A3B8" opacity="0.7" />
+          <circle cx="26" cy="19" r="3" fill="#38BDF8" />
+          <circle cx="35" cy="21" r="2.6" fill="#38BDF8" />
+          <circle cx="43" cy="22" r="2.2" fill="#F59E0B" />
+          <circle cx="29" cy="28" r="2.3" fill="#94A3B8" opacity="0.8" />
+          <circle cx="38" cy="29" r="2.1" fill="#38BDF8" />
+          <polygon points="46,27 58,39 42,37" fill="#F59E0B" />
+          <line x1="39" y1="36" x2="46" y2="30" stroke="#38BDF8" stroke-width="2" stroke-linecap="round" />
+        </svg>
+        <div>
+          <div class="text-sm sm:text-base font-bold tracking-wide text-slate-100 leading-tight">鼎信國際科技</div>
+          <div class="font-mono-tech text-[10px] tracking-[0.16em] text-slate-400">DINGXIN TECHNOLOGY</div>
+        </div>
+      </button>
+
+      <nav class="hidden md:flex items-center gap-1" aria-label="主導覽">
+        <button type="button" data-nav="home" onclick="navigate('home')" class="nav-btn px-3.5 py-2 rounded-md text-sm font-medium transition">首頁</button>
+        <button type="button" data-nav="products" onclick="navigate('products')" class="nav-btn px-3.5 py-2 rounded-md text-sm font-medium transition">全產品中心</button>
+        <button type="button" data-nav="services" onclick="navigate('services')" class="nav-btn px-3.5 py-2 rounded-md text-sm font-medium transition">客製與維修</button>
+        <button type="button" data-nav="videos" onclick="navigate('videos')" class="nav-btn px-3.5 py-2 rounded-md text-sm font-medium transition">實機影音</button>
+        <button type="button" data-nav="contact" onclick="navigate('contact')" class="nav-btn px-3.5 py-2 rounded-md text-sm font-medium transition">聯絡我們</button>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="https://www.dingxin0518.com/catalog2021.pdf" target="_blank" rel="noopener noreferrer"
+           class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-md text-xs font-medium text-slate-300 border border-slate-700/80 hover:border-slate-500 hover:text-white transition">
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          型錄 PDF
+        </a>
+        <button type="button" onclick="navigate('contact')"
+                class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md text-xs sm:text-sm font-semibold bg-sky-500 text-slate-950 hover:bg-sky-400 transition">
+          <span>詢價清單</span>
+          <span id="header-cart-count" class="font-mono-tech inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-amber-400 text-slate-950 text-xs font-bold">0</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="md:hidden border-t border-slate-800/70 px-3 py-2 flex items-center gap-1 overflow-x-auto scrollbar-hide">
+      <button type="button" data-nav="home" onclick="navigate('home')" class="nav-btn px-3 py-1.5 rounded text-xs font-medium whitespace-nowrap">首頁</button>
+      <button type="button" data-nav="products" onclick="navigate('products')" class="nav-btn px-3 py-1.5 rounded text-xs font-medium whitespace-nowrap">全產品中心 (28)</button>
+      <button type="button" data-nav="services" onclick="navigate('services')" class="nav-btn px-3 py-1.5 rounded text-xs font-medium whitespace-nowrap">客製與維修</button>
+      <button type="button" data-nav="videos" onclick="navigate('videos')" class="nav-btn px-3 py-1.5 rounded text-xs font-medium whitespace-nowrap">實機影音</button>
+      <button type="button" data-nav="contact" onclick="navigate('contact')" class="nav-btn px-3 py-1.5 rounded text-xs font-medium whitespace-nowrap">聯絡詢價</button>
+    </div>
+  </header>
+
+  <main id="app-root" class="flex-1"></main>
+
+  <footer class="bg-[#04070d] border-t border-slate-800/80 mt-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-10">
+      <div class="flex flex-col md:flex-row md:items-start justify-between gap-8 pb-8 border-b border-slate-800/70">
+        <div>
+          <div class="text-base font-bold text-slate-100">鼎信國際科技有限公司</div>
+          <div class="font-mono-tech text-xs text-slate-500 mt-0.5">DingXin International Technology Co., Ltd.</div>
+          <p class="text-xs text-slate-400 mt-3 leading-relaxed">
+            TEL 02-2668-5384 ｜ Mobile 0911-304-185 / 0981-005-758 ｜ FAX 02-2668-9823<br />
+            新北市樹林區八德街492巷1號2樓 ｜ yuchih17@gmail.com
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-x-6 gap-y-2 text-xs text-slate-400">
+          <button type="button" onclick="navigate('home')" class="hover:text-sky-400 transition">首頁</button>
+          <button type="button" onclick="navigate('products')" class="hover:text-sky-400 transition">全產品中心</button>
+          <button type="button" onclick="navigate('services')" class="hover:text-sky-400 transition">客製與維修</button>
+          <button type="button" onclick="navigate('videos')" class="hover:text-sky-400 transition">實機影片</button>
+          <a href="https://www.dingxin0518.com/catalog2021.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">目錄下載 (PDF)</a>
+          <a href="https://www.dingxin0518.com/" target="_blank" rel="noopener noreferrer" class="hover:text-sky-400 transition">原站資料源</a>
+        </div>
+      </div>
+      <div class="pt-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-slate-500">
+        <span>Copyright &copy; 2015–2026 DingXin International Technology Co., Ltd. All Rights Reserved.</span>
+        <span class="font-mono-tech">DATA SOURCE: www.dingxin0518.com</span>
+      </div>
+    </div>
+  </footer>
+
+  <div id="product-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/85 backdrop-blur-sm p-3 sm:p-6 overflow-y-auto" role="dialog" aria-modal="true">
+    <div id="product-modal-panel" class="w-full max-w-4xl max-h-[90vh] bg-[#0c1322] border border-slate-700/80 rounded-2xl shadow-2xl flex flex-col overflow-hidden"></div>
+  </div>
+
+  <div id="toast" class="fixed bottom-5 right-5 z-50 px-4 py-2.5 rounded-lg bg-[#111c30] border border-sky-500/60 text-slate-100 text-xs sm:text-sm font-medium shadow-xl opacity-0 pointer-events-none translate-y-3 transition-all duration-200"></div>
+
+  <script>
+    const SOURCE_BASE = "https://www.dingxin0518.com/";
+
+    const CATEGORIES = [
+      { id: "equipment", code: "01", name: "設備儀器 / 工具銷售", short: "自動化設備與檢測儀器", desc: "拉鉚釘槍、清洗與 PCB 清潔設備、全系列分板機、錫膏製程設備、熔錫爐、張力計與自動鎖螺絲機。" },
+      { id: "nozzle-feeder", code: "02", name: "吸嘴 / Feeder / 台車", short: "貼片機吸嘴與供料系統", desc: "各廠牌特殊（異形）吸嘴客製製作、標準 Nozzle、標準／特殊 Feeder、錫絲料槍與防靜電周轉台車。" },
+      { id: "smt-parts", code: "03", name: "SMT 配件 / 測溫器 / 維修", short: "SMT 設備配件與專業維修", desc: "各廠牌控制箱、伺服控制箱、板卡、顯示屏、置件工作頭與測溫器銷售及維修，常備各式配件耗材。" },
+      { id: "cleanroom", code: "04", name: "無塵室用品與工業耗材", short: "無塵室防護與製程耗材", desc: "靜電衣帽鞋環、自動鞋套機、NSK/THK/KLUBER 保養油品、膠材板材、烙鐵頭、針筒混合管與膠帶。" }
+    ];
+
+    const PRODUCTS = [
+      {
+        id: "product_001", code: "DX-001", cat: "equipment", thumb: "slide_001.jpg",
+        title: "博革半自動手持式拉鉚釘槍",
+        summary: "涵蓋專業級 BG、工業級 BGT 與自動化定制型 BGS 全系列，適用鐵／鋁／不鏽鋼鉚釘，大幅提升機構組裝產能。",
+        items: ["專業級 BG 系列", "工業級 BGT 系列", "自動化定制型 BGS 系列", "2.4mm–4.8mm 鉚釘"],
+        table: {
+          headers: ["分類", "型號", "鉚釘頭尺寸", "拉斷行程", "適用材質"],
+          rows: [
+            ["專業級", "BG2410-FE/AL/SS", "2.4 mm", "10 mm", "鐵 / 鋁 / 不鏽鋼"],
+            ["專業級", "BG3210-FE/AL/SS", "3.2 mm", "10 mm", "鐵 / 鋁 / 不鏽鋼"],
+            ["專業級", "BG4020-FE/AL/SS", "4.0 mm", "20 mm", "鐵 / 鋁 / 不鏽鋼"],
+            ["工業級", "BGT2410-FE/AL/SS", "2.4 mm", "10 mm", "鐵 / 鋁 / 不鏽鋼"],
+            ["工業級", "BGT3210-FE/AL/SS", "3.2 mm", "10 mm", "鐵 / 鋁 / 不鏽鋼"],
+            ["工業級", "BGT4020-FE/AL/SS", "4.0 mm", "20 mm", "鐵 / 鋁 / 不鏽鋼"],
+            ["自動化定制型", "BGS2410-FE/AL/SS", "2.4 mm", "10 mm", "鐵 / 鋁 / 不鏽鋼"],
+            ["自動化定制型", "BGS3210-FE/AL/SS", "3.2 mm", "10 mm", "鐵 / 鋁 / 不鏽鋼"],
+            ["自動化定制型", "BGS4020-FE/AL/SS", "4.0 mm", "20 mm", "鐵 / 鋁 / 不鏽鋼"],
+            ["自動化定制型", "BGS4820-FE/AL/SS", "4.8 mm", "20 mm", "鐵 / 鋁 / 不鏽鋼"]
+          ]
+        },
+        youtube: "https://www.youtube.com/playlist?list=PLX5wc8KPKCVdjsp-fdJST3TJPlDx35LzP",
+        sourcePage: "product_001.html"
+      },
+      {
+        id: "product_002", code: "DX-002", cat: "equipment", thumb: "slide_002.jpg",
+        title: "各式清洗機（吸嘴 / 載具 / 水基型鋼板清洗機）",
+        summary: "針對 SMT 吸嘴堵塞、過爐載具助焊劑殘留與鋼板錫膏清潔提供高效自動清洗系統，顯著降低拋料率並穩定印刷品質。",
+        items: ["吸嘴清洗機", "載具清洗機 PBT-700S", "水基型鋼板清洗機 PBT-1000X"],
+        features: [
+          "吸嘴清洗機：批次深層潔淨各廠牌貼片機微孔吸嘴",
+          "載具清洗機（PBT-700S）：專為過爐治具與載具設計之自動噴淋清洗系統",
+          "水基型鋼板清洗機（PBT-1000X）：環保水基製程，徹底潔淨鋼網開孔錫膏"
+        ],
+        youtube: "https://www.youtube.com/playlist?list=PLX5wc8KPKCVc7PDB-su_VbEp7tUsj61ep",
+        sourcePage: "product_002.html"
+      },
+      {
+        id: "product_003", code: "DX-003", cat: "equipment", thumb: "slide_003.jpg",
+        title: "雙面在線式 PCB 清潔機",
+        summary: "採用毛刷＋黏塵滾筒雙重清潔並內建除靜電裝置，支援 SMEMA 標準產線介面，直接串接 SMT 前端高速雙面除塵。",
+        items: ["毛刷＋黏塵滾筒雙重清潔", "內建除靜電裝置", "SMEMA 介面", "數控速度與計數"],
+        features: [
+          "1. 毛刷＋黏塵滾筒，雙重清潔",
+          "2. 去除污垢能力強，提升印刷與貼片良率",
+          "3. 內建除靜電裝置，防止微塵二次吸附",
+          "4. 穩滑傳送裝置防止基板褶皺、捲起",
+          "5. 黏塵紙卷更換週期設定功能",
+          "6. 計數器功能和數控速度顯示功能",
+          "7. 穩固平衡的寬度調節裝置",
+          "8. 較小的機器佔地面積",
+          "9. 相容標準 SMEMA 產線通訊介面"
+        ],
+        youtube: null, sourcePage: "product_003.html"
+      },
+      {
+        id: "product_004", code: "DX-004", cat: "equipment", thumb: "slide_004.jpg",
+        title: "全系列 PCB 分板機",
+        summary: "從沖壓、雙方向井字型、多刀、鍘刀、走刀到離線／In-line 曲線分板機全線齊備，極低應力守護精密 SMD 與 BGA 焊點。",
+        items: ["沖壓分板機", "雙方向井字型分板機", "多刀分板機", "鍘刀分板機", "自走式走刀分板機", "離線 / In-line 曲線分板機"],
+        features: [
+          "直線 V-Cut 系列：沖壓分板機、雙方向井字型分板機、多刀分板機、鍘刀分板機、自走式／標準走刀分板機",
+          "高速銑刀曲線系列：離線曲線分板機與 In-line 全自動在線曲線分板機",
+          "依基板板厚、連板結構與產能節拍提供客製選型評估"
+        ],
+        youtube: "https://www.youtube.com/playlist?list=PLX5wc8KPKCVd7bQzDiMd7rAO82QB3jVyX",
+        sourcePage: "product_004.html"
+      },
+      {
+        id: "product_005", code: "DX-005", cat: "equipment", thumb: "slide_007.jpg",
+        title: "錫膏攪拌機 / 半自動印刷機 / 3D 錫膏測厚儀",
+        summary: "涵蓋 SMT 前端錫膏回溫攪拌脫泡、精密鋼網印刷與 3D 光學錫膏厚度量測，強化前端焊錫品質管控。",
+        items: ["錫膏攪拌機", "半自動錫膏印刷機", "3D 錫膏測厚儀"],
+        features: [
+          "錫膏攪拌機：免開蓋公轉自轉均勻攪拌脫泡，維持錫膏黏度穩定",
+          "半自動印刷機：精密對位平台與可調刮刀壓力，適用中小量產與打樣",
+          "3D 錫膏測厚儀：精準檢測錫膏厚度、面積與體積，預防連錫與空焊"
+        ],
+        youtube: "https://www.youtube.com/playlist?list=PLX5wc8KPKCVez24UDftjARo6F5RY3FjgL",
+        sourcePage: "product_005.html"
+      },
+      {
+        id: "product_006", code: "DX-006", cat: "equipment", thumb: "slide_008.jpg",
+        title: "無鉛熔錫爐 / 自動接料帶機 / 標籤剝離機",
+        summary: "桌上型無鉛熔錫爐搭配行動式自動接料帶機與自動標籤剝離機，大幅減少產線換料停機與人工作業誤差。",
+        items: ["桌上型無鉛熔錫爐", "自動接料帶機", "自動標籤剝離機"],
+        features: [
+          "無鉛熔錫爐：耐腐蝕鈦合金槽體與精準 PID 溫控",
+          "自動接料帶機：高精準度自動接料，提升 SMT 產線連續稼動率",
+          "標籤剝離機：自動定量剝離與計數，支援多寬度製程條碼標籤"
+        ],
+        youtube: "https://www.youtube.com/playlist?list=PLX5wc8KPKCVfppx_KhMNPGPhRKr-SmGBV",
+        sourcePage: "product_006.html"
+      },
+      {
+        id: "product_007", code: "DX-007", cat: "equipment", thumb: "slide_009.jpg",
+        title: "游標卡尺 / 鋼網張力計 / 零件計數器",
+        summary: "嚴選日本 Mitutoyo 游標卡尺、瑞士 TETKO 張力計與高速 SMD 零件計數器，滿足品管檢驗與倉管盤點需求。",
+        items: ["Mitutoyo 系列游標卡尺", "瑞士 TETKO 張力計", "SMD 零件計數器"],
+        features: [
+          "日本 Mitutoyo 系列游標卡尺：高精準度公英制尺寸檢驗",
+          "瑞士 TETKO 鋼網張力計：準確量測印刷鋼板張力（N/cm）",
+          "零件計數器：快速盤點捲帶 SMD 料件數量，支援防漏檢與定量分料"
+        ],
+        youtube: "https://www.youtube.com/playlist?list=PLX5wc8KPKCVfRPR-vGaYd5c6zbdv6Y8X1",
+        sourcePage: "product_007.html"
+      },
+      {
+        id: "product_008", code: "DX-008", cat: "equipment", thumb: "slide_010.jpg",
+        title: "除靜電離子風扇 / 離子噴台 / 切膠帶機",
+        summary: "快速中和工作站靜電累積並搭配定長圓盤切膠帶機，提升 ESD 防護等級與組裝包裝作業效率。",
+        items: ["除靜電離子風扇", "除靜電離子噴台", "自動切膠帶機"],
+        features: [
+          "除靜電離子風扇：寬域離子平衡氣流，迅速消除工作區與 PCBA 靜電",
+          "除靜電離子噴台：高壓氣流定向吹塵除靜電，適用精密光學與感測器站點",
+          "切膠帶機：圓盤定長自動裁切，多人共用效率高且節省耗材"
+        ],
+        youtube: "https://www.youtube.com/playlist?list=PLX5wc8KPKCVdUpSU8jrMSgYeXnOfbE6gT",
+        sourcePage: "product_008.html"
+      },
+      {
+        id: "product_009", code: "DX-009", cat: "equipment", thumb: "slide_011.jpg",
+        title: "電動起子 / 螺絲機 / 螺絲排列機 / 鎖螺絲機",
+        summary: "提供好幫手系列防靜電電動起子、手持式氣吹螺絲機、可調軌道螺絲排列機與桌上型自動鎖螺絲機。",
+        items: ["好幫手系列電動起子", "手持式氣吹螺絲機", "可調軌道螺絲排列機", "桌上型自動鎖螺絲機"],
+        features: [
+          "好幫手系列防靜電電動起子：精準扭力控制與 ESD 安全機身",
+          "手持式氣吹螺絲機：單手吹氣供料即鎖即走，大幅縮短鎖附工時",
+          "可調軌道螺絲排列機與桌上型自動鎖螺絲機：支援高重複精度自動化鎖附"
+        ],
+        youtube: "https://www.youtube.com/playlist?list=PLX5wc8KPKCVdQT5veCSYHvCYpUoyWidM3",
+        sourcePage: "product_009.html"
+      },
+      {
+        id: "product_010", code: "DX-010", cat: "nozzle-feeder", thumb: "slide_012.jpg",
+        title: "各廠牌貼片機特殊（異形）吸嘴客製製作",
+        summary: "針對異形連接器、屏蔽罩、電感與特殊模組元件，依樣品或 CAD 圖面量身設計高精度 CNC 客製吸嘴。",
+        items: ["異形元件客製設計", "依樣品 / CAD 打樣", "防靜電陶瓷 / 鎢鋼 / 橡膠頭", "全廠牌機型對應"],
+        features: [
+          "專業評估元件重心、吸取面與防刮需求，客製最佳真空流道結構",
+          "支援 Fuji、Panasonic、Yamaha、Juki、Samsung、ASM、Hitachi 全廠牌介面",
+          "精密加工同心度檢驗，有效改善異形元件吸偏與拋料問題"
+        ],
+        youtube: null, sourcePage: "product_010.html"
+      },
+      {
+        id: "product_011", code: "DX-011", cat: "nozzle-feeder", thumb: "slide_013.jpg",
+        title: "各廠牌貼片機標準 Nozzle 銷售",
+        summary: "常備各主流 SMT 貼片機標準吸嘴規格，涵蓋 0201 微型元件至大型 IC 吸嘴，交期快速、品質穩定。",
+        items: ["Fuji NXT / XP 吸嘴", "Panasonic NPM / CM 吸嘴", "Yamaha / Juki / Samsung", "ASM / Hitachi 吸嘴"],
+        features: [
+          "齊全對應各尺寸標準吸嘴，常備庫存支援產線即時補料",
+          "高耐磨防反光表面處理，維持穩定視覺辨識對位精度"
+        ],
+        youtube: null, sourcePage: "product_011.html"
+      },
+      {
+        id: "product_012", code: "DX-012", cat: "nozzle-feeder", thumb: "slide_014.jpg",
+        title: "各廠牌貼片機 Feeder（標準 / 貼標籤 / 錫絲 / 震動料槍）",
+        summary: "供應全系列標準電動／氣動 Feeder、震動料槍、PoP 料槍、貼標籤料槍與錫絲料槍，完整支援主流 SMT 機台。",
+        items: ["標準料槍", "震動料槍", "PoP 料槍", "貼標籤料槍", "錫絲料槍"],
+        features: [
+          "標準電動／氣動 Feeder：對應 8mm–72mm 各規格編帶供料",
+          "特殊功能料槍：震動管裝料槍、PoP 料槍、貼標籤料槍與錫絲料槍"
+        ],
+        youtube: "https://www.youtube.com/playlist?list=PLX5wc8KPKCVexGAbdOqOkXgCxxy-qcmJt",
+        sourcePage: "product_012.html"
+      },
+      {
+        id: "product_013", code: "DX-013", cat: "nozzle-feeder", thumb: "slide_015.jpg",
+        title: "SMT 專用錫絲料槍",
+        summary: "將捲裝助焊錫絲連續壓制成型切斷成 0603、0805、1206 尺寸錫片，利用既有貼片機即可直接自動化貼裝。",
+        items: ["0603 / 0805 / 1206 錫片", "YAMAHA / JUKI 全系列", "PANASONIC CM / NPM", "FUJI / SAMSUNG / ASM / HITACHI"],
+        table: {
+          headers: ["支援貼片機廠牌", "對應機型系列"],
+          rows: [
+            ["YAMAHA", "全系列"],
+            ["JUKI", "全系列"],
+            ["PANASONIC", "CM 系列、NPM 系列"],
+            ["FUJI", "XP 系列、NXT 系列"],
+            ["SAMSUNG", "全系列"],
+            ["ASM", "D 系列、H 系列"],
+            ["HITACHI / 其它", "天龍及國內外所有品牌貼片機"]
+          ]
+        },
+        youtube: "https://www.youtube.com/playlist?list=PLX5wc8KPKCVexGAbdOqOkXgCxxy-qcmJt",
+        sourcePage: "product_012.html"
+      },
+      {
+        id: "product_014", code: "DX-014", cat: "nozzle-feeder", thumb: "slide_016.jpg",
+        title: "料槍周轉台車銷售",
+        summary: "專為各廠牌 SMT Feeder 打造的防靜電不鏽鋼／鋁擠型周轉台車，承載穩固、推拉順暢，大幅提升換線備料效率。",
+        items: ["FUJI", "Panasonic", "YAMAHA", "JUKI", "三星 / ASM / Hitachi"],
+        features: [
+          "完整對應 FUJI、Panasonic、YAMAHA、JUKI、三星、ASM、Hitachi 料槍掛槽",
+          "雙層高承載結構搭配靜音剎車防靜電腳輪與導電接地鏈"
+        ],
+        youtube: null, sourcePage: "product_014.html"
+      },
+      {
+        id: "product_015", code: "DX-015", cat: "nozzle-feeder", thumb: "slide_017.jpg",
+        title: "各廠牌貼片機料槍零 / 配件銷售",
+        summary: "一站備齊 Feeder 維修與保養所需控制板卡、馬達、齒輪、感應器與機構耗損件，快速修復料槍恢復上線。",
+        items: ["料槍控制板卡 / 訊號排線", "馬達 / 齒輪 / 彈簧 / 鋼繩組", "定位器 / 按鍵 / 皮帶 / 壓料蓋", "捲帶器 / Reel holder / 氣壓缸 / 電磁閥"],
+        features: [
+          "電控動力類：料槍控制板卡、訊號排線、馬達、Feeder 按鍵、電磁閥",
+          "傳動結構類：齒輪、彈簧、鋼繩組、定位器、皮帶、壓料蓋、捲帶器、Reel holder、氣壓缸"
+        ],
+        youtube: null, sourcePage: "product_015.html"
+      },
+      {
+        id: "product_016", code: "DX-016", cat: "nozzle-feeder", thumb: "slide_018.jpg",
+        title: "料捲放置台車 / PCB 周轉台車 / Magazine（含隔板配件）",
+        summary: "全系列防靜電 SMT 物料存儲與電路板周轉系統，包含料捲台車、PCB 掛籃台車、耐溫 Magazine 與隔板配件。",
+        items: ["SMD 料捲放置台車", "防靜電 PCB 周轉台車", "SMT Magazine 收板架", "Magazine 隔板配件"],
+        features: [
+          "料捲放置台車：多層分類管理 7 吋與 13 吋料捲",
+          "PCB 周轉台車與耐溫 Magazine 料框，另提供隔板與導槽配件更換"
+        ],
+        youtube: null, sourcePage: "product_016.html"
+      },
+      {
+        id: "product_017", code: "DX-017", cat: "smt-parts", thumb: "slide_019.jpg",
+        title: "各廠牌 SMT 設備控制箱、板卡與工作頭銷售 / 維修",
+        summary: "專精各廠牌 SMT 設備核心電控模組之新品／良品供應與專業維修，大幅降低維護成本並縮短產線停機時間。",
+        items: ["主控制箱 / 伺服控制箱", "各類電路板卡", "操作顯示屏", "置件工作頭 / 相機組維修"],
+        features: [
+          "電控系統維修：控制箱、伺服控制箱、驅動與 I/O 板卡故障檢測修復",
+          "視覺與人機單元：觸控顯示屏與光學相機模組維修校準",
+          "置件工作頭：各型號工作頭保養、校準與良品銷售"
+        ],
+        youtube: null, sourcePage: "product_017.html"
+      },
+      {
+        id: "product_018", code: "DX-018", cat: "smt-parts", thumb: "slide_020.jpg",
+        title: "各廠牌 SMT 設備配件與耗材銷售",
+        summary: "常備 Fuji NXT、Panasonic NPM 等主流設備關鍵機構配件、感應器與馬達，並一站供應過濾棉、銑刀、擦拭紙與接料耗材。",
+        items: ["NXT 吸嘴座 / Head 配件 / X軸馬達", "NPM 電磁閥 / 刮刀組 / 相機燈罩", "萬用 Pin / 軟頂針 / 傳送皮帶", "過濾棉 / 銑刀 / 測溫線 / 銅釦 / 擦拭紙"],
+        table: {
+          headers: ["分類", "主力供應項目與料號"],
+          rows: [
+            ["NXT 專屬配件", "NXT 吸嘴座、Head 配件組、相機燈罩+玻璃、H24/V12/H12/H12HS 吸嘴杆、一代軌道感應器 XS0145、NXTI/NXTII X軸馬達"],
+            ["NPM / 通用配件", "NPM 貼片機電磁閥、DT50 托盤 N610026560AA、刮刀組、萬用 Pin & 軟頂針、Feeder 上料台、貼片機軌道傳送皮帶"],
+            ["設備耗材", "Head 過濾棉、NXT H12HS/H08 吸嘴杆密封圈、雙面接料帶貼紙、接料銅釦、測溫線、分板機銑刀（50支/盒）"],
+            ["鋼網擦拭紙", "相容 DEK、EKRA、GKG、MPM、PANASONIC、FUJI、SAMSUNG、YAMAHA、MINAMI、KME 等各機型規格"]
+          ]
+        },
+        youtube: null, sourcePage: "product_018.html"
+      },
+      {
+        id: "product_019", code: "DX-019", cat: "smt-parts", thumb: "slide_027.jpg",
+        title: "測溫器、乘載治具與隔熱盒銷售 / 維修",
+        summary: "供應 KIC X5、KIC SPS、SlimKIC 2000、KIC Explorer 等迴焊爐溫測試儀、耐高溫隔熱盒與乘載治具，並提供專業維修。",
+        items: ["KIC X5 / SPS Smart Profiler", "SlimKIC 2000 / KIC Explorer", "測溫器乘載治具 / 隔熱盒", "測溫器專業維修"],
+        features: [
+          "多款 KIC 迴焊爐溫測試儀銷售與通道／通訊模組專業維修",
+          "配套供應耐高溫隔熱盒、乘載治具與 K-Type 測溫線"
+        ],
+        youtube: null, sourcePage: "product_019.html"
+      },
+      {
+        id: "product_020", code: "DX-020", cat: "cleanroom", thumb: "slide_028.jpg",
+        title: "無塵室用品（靜電衣帽鞋 / 靜電環 / 自動鞋套機 / 黏塵墊）",
+        summary: "完整符合電子無塵室與 ESD 防護規範，涵蓋人員防靜電穿戴、手腕帶警報監測、自動鞋套機與入口黏塵墊。",
+        items: ["靜電衣 / 靜電帽 / 靜電鞋", "拋棄式帽套 / 鞋套", "有線 / 無線靜電環與警報器", "自動鞋套機 / 黏塵墊"],
+        features: [
+          "人員穿戴：防靜電無塵服、靜電帽、防靜電工作鞋、拋棄式帽套／鞋套",
+          "靜電監測與入口管理：有線／無線靜電環、防靜電手腕帶警報器、自動鞋套機、黏塵墊"
+        ],
+        youtube: null, sourcePage: "product_020.html"
+      },
+      {
+        id: "product_021", code: "DX-021", cat: "cleanroom", thumb: "slide_031.jpg",
+        title: "設備保養油品（NSK / THK / Panasonic / KLUBER）",
+        summary: "原廠規格精密滑軌、滾珠螺桿與貼片機專用潤滑脂，確保高稼動率 SMT 設備長期平順運轉。",
+        items: ["NSK GREASE LG2 / LR3", "THK AFC GREASE", "Panasonic 原廠潤滑油", "KLUBER BARRIERTA IEL/V / MP / FL100"],
+        features: [
+          "NSK GREASE LG2（無塵室低發塵專用）、LR3（高速長壽命）",
+          "THK AFC GREASE、Panasonic 原廠保養油脂、KLUBER BARRIERTA IEL/V、MP Grease 與 FL100"
+        ],
+        youtube: null, sourcePage: "product_021.html"
+      },
+      {
+        id: "product_022", code: "DX-022", cat: "cleanroom", thumb: "slide_032.jpg",
+        title: "電子工業用膠材",
+        summary: "供應 SMT 貼片紅膠、工業厭氧螺絲固定膠、結構接著膠與點膠專用封裝膠材。",
+        items: ["SMT 貼片紅膠", "工業結構膠 / 螺絲固定膠", "電子封裝與補強膠材"],
+        features: [
+          "SMT 紅膠針筒裝：點膠拉絲少、固化強度穩定",
+          "工業級厭氧膠與結構接著劑，適用電子機構防鬆與黏接"
+        ],
+        youtube: null, sourcePage: "product_022.html"
+      },
+      {
+        id: "product_023", code: "DX-023", cat: "cleanroom", thumb: "slide_033.jpg",
+        title: "工程治具板材（FR4 / 合成石 / 電木板）",
+        summary: "過爐載具、測試治具與防靜電夾具專用 FR4 玻纖板、耐高溫合成石與各式電木板材。",
+        items: ["FR4 玻纖板", "耐高溫合成石", "電木板"],
+        features: [
+          "FR4 玻纖板：高機械強度與優良絕緣性",
+          "耐高溫合成石：低導熱、抗助焊劑腐蝕、耐反覆過爐不變形",
+          "橘／黑各色電木板，支援多厚度規格供應"
+        ],
+        youtube: null, sourcePage: "product_023.html"
+      },
+      {
+        id: "product_024", code: "DX-024", cat: "cleanroom", thumb: "slide_034.jpg",
+        title: "各類無鉛焊接烙鐵頭",
+        summary: "長壽命無鉛電鍍烙鐵頭，回溫迅速、上錫順暢，涵蓋刀口、尖頭、馬蹄斜口等各式焊嘴。",
+        items: ["刀口（K 型）", "精密尖頭（I / B 型）", "馬蹄斜口（C 型）", "無鉛長壽命鍍層"],
+        features: [
+          "多層防氧化電鍍工藝，大幅延長無鉛高溫作業壽命",
+          "相容各主流焊台型號，規格齊全"
+        ],
+        youtube: null, sourcePage: "product_024.html"
+      },
+      {
+        id: "product_025", code: "DX-025", cat: "cleanroom", thumb: "slide_035.jpg",
+        title: "點膠針筒 / 靜態混合管",
+        summary: "工業級精密點膠針筒、防滴漏活塞、透明點膠管與 AB 雙液螺旋靜態混合管。",
+        items: ["工業點膠針筒", "精密點膠針頭", "AB 膠靜態螺旋混合管"],
+        features: [
+          "高精度針筒與活塞防止拉絲氣泡，確保出膠量均勻",
+          "多款容量與管長規格，對應各式點膠機與雙液膠槍"
+        ],
+        youtube: null, sourcePage: "product_025.html"
+      },
+      {
+        id: "product_026", code: "DX-026", cat: "cleanroom", thumb: "slide_036.jpg",
+        title: "各類無塵手套 / 防靜電指套",
+        summary: "防靜電 PU 塗層手套、無塵無粉丁腈／乳膠檢驗手套與無粉防靜電手指套。",
+        items: ["防靜電 PU 塗層手套", "無塵無粉丁腈 / 乳膠手套", "粉紅 / 米白防靜電指套"],
+        features: [
+          "透氣防滑不掉屑，兼顧操作靈活度與嚴格 ESD 防護",
+          "無硫無粉配方，避免精密元件接觸氧化"
+        ],
+        youtube: null, sourcePage: "product_026.html"
+      },
+      {
+        id: "product_027", code: "DX-027", cat: "cleanroom", thumb: "slide_037.jpg",
+        title: "各類無塵擦拭棒",
+        summary: "日本 HUBY-340 工業棉棒、超細纖維無塵布擦拭棒與海綿頭防靜電擦拭棒，適用光學鏡頭與吸嘴精密清潔。",
+        items: ["HUBY-340 工業棉棒", "無塵海綿頭擦拭棒", "無塵布擦拭棒", "防靜電黑桿擦拭棒"],
+        features: [
+          "低發塵高吸液率，耐 IPA 溶劑且無黏著劑殘留",
+          "尖頭、平頭、圓頭多種尺寸齊全"
+        ],
+        youtube: null, sourcePage: "product_027.html"
+      },
+      {
+        id: "product_028", code: "DX-028", cat: "cleanroom", thumb: "slide_038.jpg",
+        title: "各類工業製程膠帶",
+        summary: "3M 工業膠帶、耐高溫金手指（Kapton）膠帶與無殘膠遮蔽固定膠帶，滿足過爐與電子組裝需求。",
+        items: ["3M 工業膠帶", "耐高溫金手指 (Kapton) 膠帶", "防靜電遮蔽固定膠帶"],
+        features: [
+          "耐高溫聚醯亞胺膠帶撕除不留殘膠，保護金手指與焊盤",
+          "支援依產線需求提供各寬度分條規格"
+        ],
+        youtube: null, sourcePage: "product_028.html"
+      }
+    ];
+
+    const state = { page: "home", cat: "all", query: "", videoOnly: false, cart: [], toastTimer: null };
+
+    function getCatName(id) { return (CATEGORIES.find(c => c.id === id) || {}).name || ""; }
+
+    function catSchematicSvg(catId) {
+      const svgs = {
+        equipment: '<svg class="w-12 h-12 text-sky-400/80" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="10" width="36" height="24" rx="3"/><path d="M14 22h8m-4-4v8M28 19h8M28 25h5M16 38h16M24 34v4"/></svg>',
+        "nozzle-feeder": '<svg class="w-12 h-12 text-amber-400/85" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M18 8h12v10l-4 6v10l-2 6-2-6V24l-4-6V8z"/><line x1="12" y1="14" x2="36" y2="14"/><circle cx="24" cy="18" r="2"/></svg>',
+        "smt-parts": '<svg class="w-12 h-12 text-sky-300/85" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="14" y="14" width="20" height="20" rx="2"/><rect x="20" y="20" width="8" height="8"/><path d="M18 8v6M24 8v6M30 8v6M18 34v6M24 34v6M30 34v6M8 18h6M8 24h6M8 30h6M34 18h6M34 24h6M34 30h6"/></svg>',
+        cleanroom: '<svg class="w-12 h-12 text-emerald-400/80" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M24 6l14 6v11c0 9.5-6 16.2-14 19-8-2.8-14-9.5-14-19V12l14-6z"/><path d="M18 24l4 4 8-8"/></svg>'
+      };
+      return svgs[catId] || svgs.equipment;
+    }
+
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.remove("opacity-0", "translate-y-3");
+      clearTimeout(state.toastTimer);
+      state.toastTimer = setTimeout(() => el.classList.add("opacity-0", "translate-y-3"), 2800);
+    }
+
+    function updateHeader() {
+      document.querySelectorAll(".nav-btn").forEach(btn => {
+        const active = btn.dataset.nav === state.page;
+        btn.className = "nav-btn px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-md text-xs sm:text-sm font-medium whitespace-nowrap transition " +
+          (active ? "bg-sky-500/15 text-sky-300 border border-sky-500/30" : "text-slate-300 hover:text-white hover:bg-slate-800/70 border border-transparent");
+      });
+      document.getElementById("header-cart-count").textContent = state.cart.length;
+    }
+
+    function navigate(page, catFilter) {
+      state.page = page;
+      if (catFilter) state.cat = catFilter;
+      updateHeader();
+      renderPage();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function toggleCart(productId, e) {
+      if (e) e.stopPropagation();
+      const prod = PRODUCTS.find(p => p.id === productId);
+      if (!prod) return;
+      const idx = state.cart.indexOf(productId);
+      if (idx === -1) {
+        state.cart.push(productId);
+        showToast(`已加入詢價清單：${prod.title}`);
+      } else {
+        state.cart.splice(idx, 1);
+        showToast(`已移除：${prod.title}`);
+      }
+      updateHeader();
+      renderPage();
+      const modal = document.getElementById("product-modal");
+      if (!modal.classList.contains("hidden") && modal.dataset.currentId === productId) {
+        openProductModal(productId);
+      }
+    }
+
+    function renderProductCard(p) {
+      const inCart = state.cart.includes(p.id);
+      return `
+        <article class="surface-card rounded-xl overflow-hidden flex flex-col transition-all duration-200 hover:-translate-y-0.5">
+          <div onclick="openProductModal('${p.id}')" class="relative h-40 bg-[#0a111f] border-b border-slate-800/80 flex items-center justify-center cursor-pointer overflow-hidden group">
+            <div class="flex flex-col items-center justify-center gap-2 text-center px-4">
+              ${catSchematicSvg(p.cat)}
+              <span class="font-mono-tech text-[11px] tracking-widest text-slate-500">${p.code} · SMT SPEC</span>
+            </div>
+            <img src="${SOURCE_BASE}image/${p.thumb}" alt="${p.title}" loading="lazy"
+                 onerror="this.remove()"
+                 class="absolute inset-0 w-full h-full object-contain bg-slate-50 p-3 transition-transform duration-300 group-hover:scale-105" />
+            <div class="absolute top-2.5 left-2.5 right-2.5 flex items-center justify-between pointer-events-none">
+              <span class="font-mono-tech text-[11px] font-semibold px-2 py-0.5 rounded bg-slate-950/90 text-slate-100 border border-slate-700/60">${p.code}</span>
+              <div class="flex gap-1.5">
+                ${p.table ? '<span class="font-mono-tech text-[10px] font-semibold px-2 py-0.5 rounded bg-sky-950/90 text-sky-300 border border-sky-500/30">規格表</span>' : ''}
+                ${p.youtube ? '<span class="font-mono-tech text-[10px] font-semibold px-2 py-0.5 rounded bg-amber-950/90 text-amber-300 border border-amber-500/30">▶ 影片</span>' : ''}
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4 flex flex-col flex-1">
+            <div class="font-mono-tech text-[11px] text-sky-400 mb-1">${getCatName(p.cat)}</div>
+            <h3 onclick="openProductModal('${p.id}')" class="text-sm sm:text-base font-bold text-slate-100 leading-snug mb-2 cursor-pointer hover:text-sky-300 transition">${p.title}</h3>
+            <p class="text-xs text-slate-400 leading-relaxed mb-3 line-clamp-2">${p.summary}</p>
+            <div class="flex flex-wrap gap-1.5 mb-4 flex-1 content-start">
+              ${p.items.slice(0, 4).map(it => `<span class="text-[11px] px-2 py-0.5 rounded bg-slate-800/80 text-slate-300 border border-slate-700/60">${it}</span>`).join("")}
+            </div>
+            <div class="pt-3 border-t border-slate-800/80 flex items-center gap-2">
+              <button type="button" onclick="openProductModal('${p.id}')" class="flex-1 py-2 px-3 rounded-lg bg-slate-800/90 hover:bg-slate-700 text-slate-100 text-xs font-semibold transition">檢視詳細規格</button>
+              <button type="button" onclick="toggleCart('${p.id}', event)"
+                      class="py-2 px-3 rounded-lg text-xs font-semibold transition ${inCart ? 'bg-amber-500/20 text-amber-300 border border-amber-500/40' : 'border border-slate-700 text-slate-300 hover:border-sky-400 hover:text-sky-300'}">
+                ${inCart ? '✓ 已加入' : '＋ 詢價'}
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderHome() {
+      const featured = ["product_001", "product_003", "product_004", "product_010", "product_017", "product_018"].map(id => PRODUCTS.find(p => p.id === id));
+      return `
+        <section class="hero-canvas border-b border-slate-800/80">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 lg:py-20 grid lg:grid-cols-12 gap-10 items-center">
+            <div class="lg:col-span-7">
+              <div class="font-mono-tech text-xs tracking-[0.18em] text-sky-400 uppercase flex items-center gap-2.5">
+                <span class="w-6 h-px bg-sky-400"></span>
+                DINGXIN INTERNATIONAL TECHNOLOGY · EST. 2015
+              </div>
+              <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-slate-50 leading-[1.15] mt-4">
+                精密 SMT 設備與<br />
+                <span class="text-slate-300 font-semibold">電子製程耗材解決方案</span>
+              </h1>
+              <div class="mt-5 py-3 border-y border-slate-800/90 flex flex-wrap items-center gap-3">
+                <span class="text-amber-400 font-bold tracking-[0.22em] text-sm sm:text-base">快速 ｜ 誠信 ｜ 專業</span>
+                <span class="hidden sm:inline-block w-px h-4 bg-slate-700"></span>
+                <span class="font-mono-tech text-xs tracking-[0.14em] text-slate-400">PROFESSIONAL EQUIPMENT &amp; MATERIAL</span>
+              </div>
+              <p class="mt-5 text-sm sm:text-base text-slate-300 leading-relaxed max-w-xl">
+                深耕台灣 SMT 電子組裝與半導體製程供應鏈，提供全系列分板機、清洗與錫膏檢測設備、各廠牌貼片機特殊（異形）吸嘴客製、標準 Nozzle / Feeder、控制箱與測溫器維修，以及無塵室工業耗材。
+              </p>
+              <div class="mt-7 flex flex-wrap gap-3">
+                <button type="button" onclick="navigate('products', 'all')" class="px-5 py-2.5 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm transition inline-flex items-center gap-2">
+                  瀏覽 28 條完整產品線
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </button>
+                <a href="https://www.dingxin0518.com/catalog2021.pdf" target="_blank" rel="noopener noreferrer"
+                   class="px-5 py-2.5 rounded-lg bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-slate-100 font-semibold text-sm transition inline-flex items-center gap-2">
+                  下載 2021 產品型錄 (PDF)
+                </a>
+                <button type="button" onclick="navigate('videos')" class="px-4 py-2.5 rounded-lg border border-slate-700/80 hover:border-amber-400/50 text-slate-300 hover:text-amber-300 text-sm font-medium transition">
+                  ▶ 實機運作影片
+                </button>
+              </div>
+            </div>
+
+            <div class="lg:col-span-5">
+              <div class="surface-card rounded-2xl p-5 sm:p-6">
+                <div class="flex items-center justify-between pb-3 border-b border-slate-800">
+                  <span class="font-mono-tech text-xs text-sky-400 tracking-wider">SMT LINE COVERAGE MATRIX</span>
+                  <span class="font-mono-tech text-[11px] text-slate-400">dingxin0518.com</span>
+                </div>
+                <div class="grid grid-cols-2 gap-3 mt-4">
+                  ${CATEGORIES.map(c => {
+                    const cnt = PRODUCTS.filter(p => p.cat === c.id).length;
+                    return `
+                      <button type="button" onclick="navigate('products', '${c.id}')" class="text-left p-3.5 rounded-xl bg-[#070d18] border border-slate-800 hover:border-sky-500/50 transition group">
+                        <div class="flex items-center justify-between">
+                          <span class="font-mono-tech text-xs font-bold text-amber-400">${c.code}</span>
+                          <span class="font-mono-tech text-[11px] text-slate-500">${cnt} 項</span>
+                        </div>
+                        <div class="text-sm font-bold text-slate-100 mt-2 group-hover:text-sky-300 transition">${c.short}</div>
+                        <div class="text-[11px] text-slate-400 mt-1 line-clamp-2">${c.desc}</div>
+                      </button>
+                    `;
+                  }).join("")}
+                </div>
+                <div class="grid grid-cols-3 gap-2 mt-4 pt-4 border-t border-slate-800 text-center">
+                  <div><div class="font-mono-tech text-lg font-bold text-slate-100">28<span class="text-sky-400">+</span></div><div class="text-[11px] text-slate-400">專業產品線</div></div>
+                  <div><div class="font-mono-tech text-lg font-bold text-slate-100">38<span class="text-sky-400">+</span></div><div class="text-[11px] text-slate-400">主力設備配件</div></div>
+                  <div><div class="font-mono-tech text-lg font-bold text-slate-100">09</div><div class="text-[11px] text-slate-400">實機影音清單</div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 py-12">
+          <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+            <div>
+              <div class="font-mono-tech text-xs tracking-[0.16em] text-sky-400">FLAGSHIP SOLUTIONS</div>
+              <h2 class="text-2xl font-bold text-slate-100 mt-1">熱門主力設備與關鍵服務</h2>
+            </div>
+            <button type="button" onclick="navigate('products', 'all')" class="text-sm font-semibold text-sky-400 hover:text-sky-300 transition">查看全部 28 項產品 →</button>
+          </div>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">${featured.map(renderProductCard).join("")}</div>
+        </section>
+
+        <section class="bg-[#0b1220] border-y border-slate-800/80 py-10">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6">
+            <div class="font-mono-tech text-xs tracking-[0.16em] text-slate-400 text-center mb-4">SUPPORTED SMT &amp; INDUSTRIAL BRANDS</div>
+            <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-4 font-mono-tech text-xs sm:text-sm text-slate-300">
+              ${["FUJI (NXT / XP)", "PANASONIC (NPM / CM)", "YAMAHA", "JUKI", "SAMSUNG", "ASM SIPLACE", "HITACHI", "KIC", "Mitutoyo", "NSK / THK / KLUBER"].map(b =>
+                `<span class="px-3.5 py-1.5 rounded-lg bg-[#060a11] border border-slate-800">${b}</span>`
+              ).join("")}
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderProductsPage() {
+      const q = state.query.trim().toLowerCase();
+      const filtered = PRODUCTS.filter(p => {
+        if (state.cat !== "all" && p.cat !== state.cat) return false;
+        if (state.videoOnly && !p.youtube) return false;
+        if (q) {
+          const tbl = p.table ? p.table.rows.flat().join(" ") : "";
+          const fts = p.features ? p.features.join(" ") : "";
+          const hay = [p.code, p.title, p.summary, getCatName(p.cat), ...p.items, fts, tbl].join(" ").toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-10">
+          <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+            <div>
+              <div class="font-mono-tech text-xs tracking-[0.16em] text-sky-400">INTERACTIVE CATALOG · 28 LINES</div>
+              <h1 class="text-2xl sm:text-3xl font-bold text-slate-100 mt-1">全系列產品中心</h1>
+              <p class="text-sm text-slate-400 mt-1">完整保留原官網資料源並重構為結構化技術規格，點擊任一產品即可檢視詳細型號表或加入詢價清單。</p>
+            </div>
+            <a href="https://www.dingxin0518.com/catalog2021.pdf" target="_blank" rel="noopener noreferrer"
+               class="px-4 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-xs font-semibold text-slate-200 transition">
+              下載原站完整型錄 (catalog2021.pdf)
+            </a>
+          </div>
+
+          <div class="surface-card rounded-xl p-4 mb-6 space-y-3">
+            <div class="flex flex-wrap gap-2">
+              <button type="button" onclick="setCat('all')" class="px-3 py-1.5 rounded-md text-xs font-semibold transition ${state.cat === 'all' ? 'bg-sky-500 text-slate-950' : 'bg-slate-900 text-slate-300 hover:text-white border border-slate-800'}">全部產品 (${PRODUCTS.length})</button>
+              ${CATEGORIES.map(c => {
+                const cnt = PRODUCTS.filter(p => p.cat === c.id).length;
+                const active = state.cat === c.id;
+                return `<button type="button" onclick="setCat('${c.id}')" class="px-3 py-1.5 rounded-md text-xs font-semibold transition ${active ? 'bg-sky-500 text-slate-950' : 'bg-slate-900 text-slate-300 hover:text-white border border-slate-800'}">${c.name} (${cnt})</button>`;
+              }).join("")}
+            </div>
+            <div class="flex flex-wrap items-center gap-3">
+              <div class="relative flex-1 min-w-[220px]">
+                <input id="catalog-search-input" type="search" value="${state.query.replace(/"/g, '&quot;')}" oninput="setQuery(this.value)"
+                       placeholder="搜尋關鍵字、型號或廠牌（例：分板機、NXT、KIC、NSK、吸嘴、靜電）"
+                       class="w-full pl-9 pr-4 py-2 rounded-lg bg-[#060a11] border border-slate-700/90 focus:border-sky-500 focus:outline-none text-sm text-slate-100 placeholder:text-slate-500" />
+                <svg class="w-4 h-4 text-slate-500 absolute left-3 top-1/2 -translate-y-1/2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              </div>
+              <label class="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-[#060a11] border ${state.videoOnly ? 'border-amber-500/60 text-amber-300' : 'border-slate-800 text-slate-300'} text-xs cursor-pointer select-none">
+                <input type="checkbox" ${state.videoOnly ? 'checked' : ''} onchange="setVideoOnly(this.checked)" class="accent-sky-500" />
+                僅顯示含實機影片
+              </label>
+              <span class="font-mono-tech text-xs text-slate-400 ml-auto">顯示 ${filtered.length} / ${PRODUCTS.length} 項</span>
+            </div>
+          </div>
+
+          ${filtered.length > 0 ? `<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">${filtered.map(renderProductCard).join("")}</div>` : `
+            <div class="surface-card rounded-xl p-10 text-center">
+              <div class="text-base font-bold text-slate-200">找不到符合條件的產品</div>
+              <p class="text-xs text-slate-400 mt-1 mb-4">請嘗試其他關鍵字或重設篩選條件。</p>
+              <button type="button" onclick="resetCatalogFilters()" class="px-4 py-2 rounded-lg bg-sky-500 text-slate-950 text-xs font-semibold">重設所有條件</button>
+            </div>
+          `}
+        </section>
+      `;
+    }
+
+    function renderServicesPage() {
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-10 space-y-8">
+          <div>
+            <div class="font-mono-tech text-xs tracking-[0.16em] text-sky-400">CUSTOM ENGINEERING &amp; REPAIR</div>
+            <h1 class="text-2xl sm:text-3xl font-bold text-slate-100 mt-1">SMT 客製吸嘴與核心設備維修服務</h1>
+            <p class="text-sm text-slate-400 mt-2 max-w-2xl">除標準機台與耗材供應外，鼎信國際科技具備精密異形吸嘴客製加工與各廠牌 SMT 核心電控／測溫器專業維修能力，協助電子製造廠有效降低停線損失。</p>
+          </div>
+          <div class="grid md:grid-cols-3 gap-5">
+            <div class="surface-card rounded-xl p-6 flex flex-col justify-between">
+              <div>
+                <div class="font-mono-tech text-xs text-amber-400 font-bold mb-2">SERVICE 01</div>
+                <h2 class="text-lg font-bold text-slate-100">特殊（異形）吸嘴客製製作</h2>
+                <p class="text-xs text-slate-400 leading-relaxed mt-2">針對異形連接器、屏蔽蓋、大型電感、模組與非標準電子零件，依實品樣件或 2D/3D 圖面設計高精度 CNC 真空吸嘴，解決吸偏與高拋料難題。</p>
+                <ul class="mt-4 space-y-1.5 text-xs text-slate-300">
+                  <li>• 適用廠牌：Fuji / Panasonic / Yamaha / Juki / Samsung / ASM</li>
+                  <li>• 材質選配：防靜電陶瓷、鎢鋼、PEEK 與緩衝橡膠頭</li>
+                  <li>• 同步常備各廠牌標準 Nozzle 與 Feeder 供料器</li>
+                </ul>
+              </div>
+              <button type="button" onclick="openProductModal('product_010')" class="mt-5 py-2 px-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-sky-300 transition">查看 DX-010 吸嘴詳情 →</button>
+            </div>
+            <div class="surface-card rounded-xl p-6 flex flex-col justify-between">
+              <div>
+                <div class="font-mono-tech text-xs text-amber-400 font-bold mb-2">SERVICE 02</div>
+                <h2 class="text-lg font-bold text-slate-100">SMT 電控板卡與置件工作頭維修</h2>
+                <p class="text-xs text-slate-400 leading-relaxed mt-2">提供各廠牌 SMT 設備之主控制箱、伺服控制箱、驅動板卡、顯示屏、相機組與置件工作頭之專業檢測維修及良品交換服務。</p>
+                <ul class="mt-4 space-y-1.5 text-xs text-slate-300">
+                  <li>• 顯著節省原廠新品替換採購成本</li>
+                  <li>• 支援 NXT / NPM 等主力機型關鍵配件與馬達供應</li>
+                  <li>• 快速檢測報價，縮短產線停機等待時間</li>
+                </ul>
+              </div>
+              <button type="button" onclick="openProductModal('product_017')" class="mt-5 py-2 px-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-sky-300 transition">查看 DX-017 維修項目 →</button>
+            </div>
+            <div class="surface-card rounded-xl p-6 flex flex-col justify-between">
+              <div>
+                <div class="font-mono-tech text-xs text-amber-400 font-bold mb-2">SERVICE 03</div>
+                <h2 class="text-lg font-bold text-slate-100">爐溫測溫器維修與治具配置</h2>
+                <p class="text-xs text-slate-400 leading-relaxed mt-2">銷售與維修 KIC X5、SPS、SlimKIC 2000、KIC Explorer 等迴焊爐溫測試儀，並供應耐高溫隔熱盒、乘載治具與測溫線。</p>
+                <ul class="mt-4 space-y-1.5 text-xs text-slate-300">
+                  <li>• 測溫通道異常、電池與通訊模組專業檢修</li>
+                  <li>• 配套供應耐高溫隔熱盒與合成石／FR4 載具板材</li>
+                  <li>• 確保迴焊製程溫度曲線精準可控</li>
+                </ul>
+              </div>
+              <button type="button" onclick="openProductModal('product_019')" class="mt-5 py-2 px-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-sky-300 transition">查看 DX-019 測溫器詳情 →</button>
+            </div>
+          </div>
+          <div class="surface-card rounded-2xl p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+            <div>
+              <div class="font-mono-tech text-xs text-sky-400">RAPID ENGINEERING RESPONSE</div>
+              <h3 class="text-lg font-bold text-slate-100 mt-1">需要客製打樣或設備緊急維修支援？</h3>
+              <p class="text-xs text-slate-400 mt-1">直接聯繫業務窗口 陳育誌先生 0911-304-185，或將圖面與故障機型寄至 yuchih17@gmail.com。</p>
+            </div>
+            <button type="button" onclick="navigate('contact')" class="px-5 py-2.5 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 text-sm font-semibold shrink-0 transition">立即填寫技術諮詢單</button>
+          </div>
+        </section>
+      `;
+    }
+
+    function renderVideosPage() {
+      const seen = new Set();
+      const vids = PRODUCTS.filter(p => { if (!p.youtube || seen.has(p.youtube)) return false; seen.add(p.youtube); return true; });
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-10">
+          <div class="flex flex-wrap items-end justify-between gap-4 mb-6">
+            <div>
+              <div class="font-mono-tech text-xs tracking-[0.16em] text-amber-400">YOUTUBE LIVE OPERATION</div>
+              <h1 class="text-2xl sm:text-3xl font-bold text-slate-100 mt-1">實機運作影音專區（9 大設備系列）</h1>
+              <p class="text-sm text-slate-400 mt-1">完整串接原官網各機台專屬 YouTube 實機展示播放清單，直接觀摩運作效率與製程精度。</p>
+            </div>
+            <a href="https://www.youtube.com/channel/UCmohmrul8WSO2-xMjEO5owQ/featured" target="_blank" rel="noopener noreferrer"
+               class="px-4 py-2 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 text-amber-300 text-xs font-semibold transition">
+              開啟鼎信官方 YouTube 頻道 ↗
+            </a>
+          </div>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            ${vids.map(v => `
+              <a href="${v.youtube}" target="_blank" rel="noopener noreferrer" class="surface-card rounded-xl overflow-hidden flex flex-col group transition hover:-translate-y-0.5">
+                <div class="relative h-40 bg-[#080f1d] flex items-center justify-center border-b border-slate-800/80 overflow-hidden">
+                  ${catSchematicSvg(v.cat)}
+                  <img src="${SOURCE_BASE}image/${v.thumb}" alt="${v.title}" loading="lazy" onerror="this.remove()"
+                       class="absolute inset-0 w-full h-full object-contain bg-slate-50 p-3" />
+                  <div class="absolute inset-0 bg-slate-950/40 group-hover:bg-slate-950/25 transition flex items-center justify-center">
+                    <div class="w-12 h-12 rounded-full bg-slate-950/90 border border-slate-400/40 group-hover:bg-sky-500 group-hover:text-slate-950 group-hover:border-transparent text-white flex items-center justify-center transition">
+                      <svg class="w-5 h-5 ml-0.5" viewBox="0 0 24 24" fill="currentColor"><polygon points="8,5 19,12 8,19"/></svg>
+                    </div>
+                  </div>
+                </div>
+                <div class="p-4 flex flex-col flex-1">
+                  <div class="font-mono-tech text-[11px] text-amber-400">${v.code} · YOUTUBE PLAYLIST</div>
+                  <h3 class="text-sm font-bold text-slate-100 mt-1 mb-2 leading-snug">${v.title}</h3>
+                  <span class="text-xs font-semibold text-sky-400 mt-auto">前往 YouTube 觀看實機影片 ↗</span>
+                </div>
+              </a>
+            `).join("")}
+          </div>
+        </section>
+      `;
+    }
+
+    function renderContactPage() {
+      const cartItems = state.cart.map(id => PRODUCTS.find(p => p.id === id)).filter(Boolean);
+      return `
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 py-8 sm:py-10">
+          <div class="mb-6">
+            <div class="font-mono-tech text-xs tracking-[0.16em] text-sky-400">DIRECT CONTACT &amp; MULTI-ITEM RFQ</div>
+            <h1 class="text-2xl sm:text-3xl font-bold text-slate-100 mt-1">聯絡我們與線上快速詢價</h1>
+          </div>
+          <div class="grid lg:grid-cols-12 gap-6 items-start">
+            <div class="lg:col-span-5 surface-card rounded-2xl p-6 space-y-5">
+              <div>
+                <h2 class="text-lg font-bold text-slate-100">鼎信國際科技有限公司</h2>
+                <div class="font-mono-tech text-xs text-slate-400 mt-0.5">DingXin International Technology Co., Ltd.</div>
+              </div>
+              <div class="space-y-4 text-sm">
+                <div class="pb-3.5 border-b border-slate-800">
+                  <div class="font-mono-tech text-[11px] text-slate-400">業務聯絡窗口（陳育誌）</div>
+                  <div class="font-mono-tech font-bold text-slate-100 mt-1">
+                    <a href="tel:0911304185" class="hover:text-sky-400">0911-304-185</a> /
+                    <a href="tel:0981005758" class="hover:text-sky-400">0981-005-758</a>
+                  </div>
+                  <div class="font-mono-tech text-xs text-slate-400 mt-1">TEL 02-2668-5384 ｜ FAX 02-2668-9823</div>
+                </div>
+                <div class="pb-3.5 border-b border-slate-800">
+                  <div class="font-mono-tech text-[11px] text-slate-400">電子信箱 EMAIL</div>
+                  <a href="mailto:yuchih17@gmail.com" class="font-mono-tech font-bold text-sky-400 hover:text-sky-300 block mt-1">yuchih17@gmail.com</a>
+                </div>
+                <div>
+                  <div class="font-mono-tech text-[11px] text-slate-400">公司地址 ADDRESS</div>
+                  <div class="font-semibold text-slate-100 mt-1">新北市樹林區八德街492巷1號2樓</div>
+                  <a href="https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E5%8C%97%E5%B8%82%E6%A8%B9%E6%9E%97%E5%8D%80%E5%85%AB%E5%BE%B7%E8%A1%97492%E5%B7%B71%E8%99%9F2%E6%A8%93"
+                     target="_blank" rel="noopener noreferrer" class="text-xs text-sky-400 hover:underline mt-1 inline-block">在 Google 地圖檢視位置 ↗</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 surface-card rounded-2xl p-6">
+              <h2 class="text-lg font-bold text-slate-100">線上快速詢價單</h2>
+              <p class="text-xs text-slate-400 mt-1 mb-4">支援多品項合併詢價，填寫後可一鍵開啟郵件程式寄送至 yuchih17@gmail.com 或複製摘要傳送。</p>
+              <div class="mb-4">
+                <div class="text-xs font-semibold text-slate-300 mb-1.5">已選取詢價清單（${cartItems.length} 項）</div>
+                <div class="p-3 rounded-lg bg-[#060a11] border border-slate-800 flex flex-wrap gap-2 min-h-[44px] items-center">
+                  ${cartItems.length > 0 ? cartItems.map(p => `
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded bg-sky-500/15 border border-sky-500/30 text-xs text-slate-100">
+                      <span>${p.code} ${p.title}</span>
+                      <button type="button" onclick="toggleCart('${p.id}')" class="text-slate-400 hover:text-amber-300">✕</button>
+                    </span>
+                  `).join("") : '<span class="text-xs text-slate-500">尚未加入多筆產品，您可於「全產品中心」點擊「＋ 詢價」加入，或直接於下方選單選取。</span>'}
+                </div>
+              </div>
+              <form onsubmit="submitRfq(event)" class="space-y-3.5">
+                <div class="grid sm:grid-cols-2 gap-3.5">
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">公司 / 廠區名稱</label>
+                    <input id="rfq-company" type="text" placeholder="例：〇〇電子股份有限公司" class="w-full px-3 py-2 rounded-lg bg-[#060a11] border border-slate-700/80 focus:border-sky-500 focus:outline-none text-sm text-slate-100" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">聯絡人姓名</label>
+                    <input id="rfq-name" type="text" placeholder="例：王先生 / 林小姐" class="w-full px-3 py-2 rounded-lg bg-[#060a11] border border-slate-700/80 focus:border-sky-500 focus:outline-none text-sm text-slate-100" />
+                  </div>
+                </div>
+                <div class="grid sm:grid-cols-2 gap-3.5">
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">聯絡電話 / 分機</label>
+                    <input id="rfq-phone" type="tel" placeholder="例：02-xxxx-xxxx #123" class="w-full px-3 py-2 rounded-lg bg-[#060a11] border border-slate-700/80 focus:border-sky-500 focus:outline-none text-sm text-slate-100" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-semibold text-slate-300 mb-1">主要詢價產品線</label>
+                    <select id="rfq-product" class="w-full px-3 py-2 rounded-lg bg-[#060a11] border border-slate-700/80 focus:border-sky-500 focus:outline-none text-sm text-slate-100">
+                      <option value="全系列產品 / 綜合詢價">全系列產品 / 綜合詢價</option>
+                      ${PRODUCTS.map(p => `<option value="${p.code} ${p.title}">${p.code} — ${p.title}</option>`).join("")}
+                    </select>
+                  </div>
+                </div>
+                <div>
+                  <label class="block text-xs font-semibold text-slate-300 mb-1">規格需求 / 數量 / 機型說明</label>
+                  <textarea id="rfq-msg" rows="3" placeholder="請描述機型（如 Fuji NXT / Panasonic NPM）、規格需求、數量或維修說明…" class="w-full px-3 py-2 rounded-lg bg-[#060a11] border border-slate-700/80 focus:border-sky-500 focus:outline-none text-sm text-slate-100"></textarea>
+                </div>
+                <div class="flex flex-wrap gap-3 pt-1">
+                  <button type="submit" class="px-5 py-2.5 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-semibold text-sm transition">寄送詢價信件</button>
+                  <button type="button" onclick="copyRfq()" class="px-5 py-2.5 rounded-lg bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-100 font-semibold text-sm transition">複製詢價摘要</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+      `;
+    }
+
+    function openProductModal(productId) {
+      const p = PRODUCTS.find(x => x.id === productId);
+      if (!p) return;
+      const modal = document.getElementById("product-modal");
+      const panel = document.getElementById("product-modal-panel");
+      const inCart = state.cart.includes(p.id);
+      modal.dataset.currentId = p.id;
+
+      panel.innerHTML = `
+        <div class="px-5 py-4 bg-[#111c30] border-b border-slate-800 flex items-start justify-between gap-4">
+          <div>
+            <div class="flex items-center gap-2 mb-1">
+              <span class="font-mono-tech text-xs font-bold px-2 py-0.5 rounded bg-slate-950 text-slate-100 border border-slate-700">${p.code}</span>
+              <span class="font-mono-tech text-xs text-sky-400">${getCatName(p.cat)}</span>
+            </div>
+            <h2 class="text-lg sm:text-xl font-bold text-slate-50">${p.title}</h2>
+          </div>
+          <button type="button" onclick="closeProductModal()" class="w-9 h-9 rounded-lg border border-slate-700 text-slate-400 hover:text-white hover:bg-slate-800 flex items-center justify-center shrink-0">✕</button>
+        </div>
+
+        <div class="p-5 overflow-y-auto space-y-5">
+          <div class="grid sm:grid-cols-12 gap-5 items-start">
+            <div class="sm:col-span-4 rounded-xl bg-[#070d18] border border-slate-800 aspect-square flex items-center justify-center relative overflow-hidden">
+              <div class="flex flex-col items-center gap-2">${catSchematicSvg(p.cat)}<span class="font-mono-tech text-xs text-slate-500">${p.code}</span></div>
+              <img src="${SOURCE_BASE}image/${p.thumb}" alt="${p.title}" onerror="this.remove()" class="absolute inset-0 w-full h-full object-contain bg-slate-50 p-4" />
+            </div>
+            <div class="sm:col-span-8 space-y-3">
+              <p class="text-sm text-slate-300 leading-relaxed">${p.summary}</p>
+              <div class="flex flex-wrap gap-1.5">${p.items.map(it => `<span class="text-xs px-2.5 py-1 rounded bg-slate-800/90 text-slate-200 border border-slate-700/70">${it}</span>`).join("")}</div>
+              <div class="p-3 rounded-lg bg-[#080f1d] border border-slate-800 text-xs text-slate-400">
+                詳細規格與即時報價窗口：<strong class="text-slate-100">陳育誌 0911-304-185</strong> ｜ TEL 02-2668-5384 ｜ yuchih17@gmail.com
+              </div>
+            </div>
+          </div>
+
+          ${p.table ? `
+            <div>
+              <div class="font-mono-tech text-xs text-sky-400 mb-2">TECHNICAL SPECIFICATIONS</div>
+              <div class="overflow-x-auto rounded-lg border border-slate-800">
+                <table class="spec-table w-full border-collapse">
+                  <thead><tr>${p.table.headers.map(h => `<th>${h}</th>`).join("")}</tr></thead>
+                  <tbody>${p.table.rows.map(r => `<tr>${r.map(c => `<td>${c}</td>`).join("")}</tr>`).join("")}</tbody>
+                </table>
+              </div>
+            </div>
+          ` : ""}
+
+          ${p.features ? `
+            <div>
+              <div class="font-mono-tech text-xs text-sky-400 mb-2">KEY CAPABILITIES &amp; HIGHLIGHTS</div>
+              <ul class="space-y-2">${p.features.map(f => `<li class="p-3 rounded-lg bg-[#101a2c] border border-slate-800 text-xs sm:text-sm text-slate-200 leading-relaxed">${f}</li>`).join("")}</ul>
+            </div>
+          ` : ""}
+
+          <div class="pt-4 border-t border-slate-800 flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap gap-2">
+              ${p.youtube ? `<a href="${p.youtube}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/40 text-amber-300 text-xs font-semibold transition">▶ 觀看實機影片</a>` : ""}
+              <a href="${SOURCE_BASE}${p.sourcePage}" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-lg border border-slate-700 hover:border-slate-500 text-slate-300 text-xs font-medium transition">原站資料頁 ↗</a>
+            </div>
+            <div class="flex flex-wrap gap-2">
+              <button type="button" onclick="toggleCart('${p.id}')" class="px-4 py-2 rounded-lg text-xs font-semibold transition ${inCart ? 'bg-amber-500/20 text-amber-300 border border-amber-500/40' : 'bg-slate-800 hover:bg-slate-700 text-slate-100 border border-slate-700'}">
+                ${inCart ? '✓ 已在詢價清單' : '＋ 加入詢價清單'}
+              </button>
+              <button type="button" onclick="inquireNow('${p.id}')" class="px-4 py-2 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs font-semibold transition">立即前往詢價</button>
+            </div>
+          </div>
+        </div>
+      `;
+
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeProductModal() {
+      const modal = document.getElementById("product-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function inquireNow(productId) {
+      if (!state.cart.includes(productId)) state.cart.push(productId);
+      closeProductModal();
+      navigate("contact");
+    }
+
+    function setCat(cat) { state.cat = cat; renderPage(); }
+    function setQuery(val) {
+      state.query = val;
+      renderPage();
+      const inp = document.getElementById("catalog-search-input");
+      if (inp) { inp.focus(); inp.setSelectionRange(val.length, val.length); }
+    }
+    function setVideoOnly(checked) { state.videoOnly = checked; renderPage(); }
+    function resetCatalogFilters() { state.cat = "all"; state.query = ""; state.videoOnly = false; renderPage(); }
+
+    function buildRfqText() {
+      const company = (document.getElementById("rfq-company")?.value || "").trim() || "(未填寫)";
+      const name = (document.getElementById("rfq-name")?.value || "").trim() || "(未填寫)";
+      const phone = (document.getElementById("rfq-phone")?.value || "").trim() || "(未填寫)";
+      const prod = document.getElementById("rfq-product")?.value || "全系列產品";
+      const msg = (document.getElementById("rfq-msg")?.value || "").trim() || "請提供相關規格與報價資訊。";
+      const list = state.cart.map(id => { const p = PRODUCTS.find(x => x.id === id); return p ? `  - ${p.code} ${p.title}` : ""; }).filter(Boolean);
+      return [
+        "【鼎信國際科技官網 — 線上詢價單】",
+        `公司名稱：${company}`,
+        `聯絡人：${name}`,
+        `聯絡電話：${phone}`,
+        `主要詢價產品：${prod}`,
+        ...(list.length ? [`詢價清單（${list.length} 項）：`, ...list] : []),
+        `需求說明：${msg}`
+      ].join("\n");
+    }
+
+    function submitRfq(e) {
+      e.preventDefault();
+      const prod = document.getElementById("rfq-product")?.value || "產品詢價";
+      const sub = encodeURIComponent(`[官網詢價] ${prod}`);
+      const body = encodeURIComponent(buildRfqText());
+      window.open(`mailto:yuchih17@gmail.com?subject=${sub}&body=${body}`, "_blank");
+      showToast("已帶入詢價內容，或直接撥打 0911-304-185 聯繫陳育誌先生");
+    }
+
+    async function copyRfq() {
+      try {
+        await navigator.clipboard.writeText(buildRfqText());
+        showToast("已複製完整詢價摘要至剪貼簿！");
+      } catch {
+        showToast("請直接點擊「寄送詢價信件」或致電 0911-304-185");
+      }
+    }
+
+    function renderPage() {
+      const root = document.getElementById("app-root");
+      if (state.page === "home") root.innerHTML = renderHome();
+      else if (state.page === "products") root.innerHTML = renderProductsPage();
+      else if (state.page === "services") root.innerHTML = renderServicesPage();
+      else if (state.page === "videos") root.innerHTML = renderVideosPage();
+      else if (state.page === "contact") root.innerHTML = renderContactPage();
+    }
+
+    document.getElementById("product-modal").addEventListener("click", (e) => { if (e.target.id === "product-modal") closeProductModal(); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeProductModal(); });
+
+    updateHeader();
+    renderPage();
+  </script>
+</body>
+</html>
