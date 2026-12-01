@@ -99,7 +99,6 @@
         <button type="button" onclick="navigate('contact')"
                 class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-md text-xs sm:text-sm font-semibold bg-sky-500 text-slate-950 hover:bg-sky-400 transition">
           <span>詢價清單</span>
-          <span id="header-cart-count" class="font-mono-tech inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-amber-400 text-slate-950 text-xs font-bold">0</span>
         </button>
       </div>
     </div>
@@ -554,7 +553,6 @@
         btn.className = "nav-btn px-3 sm:px-3.5 py-1.5 sm:py-2 rounded-md text-xs sm:text-sm font-medium whitespace-nowrap transition " +
           (active ? "bg-sky-500/15 text-sky-300 border border-sky-500/30" : "text-slate-300 hover:text-white hover:bg-slate-800/70 border border-transparent");
       });
-      document.getElementById("header-cart-count").textContent = state.cart.length;
     }
 
     function navigate(page, catFilter) {
